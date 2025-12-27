@@ -1,0 +1,53 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: midnightblue;
+    color: grey;
+
+}
+
+h1{
+    color: blue;
+
+}
+
+/* attribute slecotor*/
+
+a{
+    color: grey;
+    text-decoration: none;
+}
+
+a:hover{
+    color: black;
+}
+
+ul>li{
+    font-weight:  bold;
+}
+
+h1+p{
+    color:grey;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+ul li:hover{
+    color: rgb(0, 0, 58);
+}
+
+ul li:nth-child{
+    background-color: gray;
+}
+
+ul li:before{
+    content: "🚀"
+}
+
+a::after{
+    content: "🐱‍🚀"
+}
+
+p::first-letter {
+    font-size: 200%;
+    color: crimson;
+}
